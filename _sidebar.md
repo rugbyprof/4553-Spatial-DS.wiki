@@ -1,6 +1,8 @@
 **Basic Definitions**
 * [[Points, Lines, Polygons]]
 * [[Trees, Graphs]]
+* [[Topological Relationships]]
+* [[Minimum Bounding Rectangle]]
 
 **Trees**
 * [[R-Tree]]
