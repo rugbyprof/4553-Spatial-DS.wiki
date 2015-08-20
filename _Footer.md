@@ -1,0 +1,1 @@
+Terry Griffin PhD - Midwestern State University
