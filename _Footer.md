@@ -1,1 +1,1 @@
-Terry Griffin PhD - Midwestern State University
+{{Fall 2015}} :: {{Spatial Data Structures}} :: {{Midwestern State University}}
