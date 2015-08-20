@@ -1,14 +1,20 @@
 **Basic Definitions**
-* [[Points, Lines, Polygons]] *
-* [[Trees, Graphs]] *
+* [[Points, Lines, Polygons]]
+* [[Trees, Graphs]]
 
 **Trees**
-* [[R-Tree]] *
-* [[B-Tree]] *
-* [[R*-Tree]] *
-* [[Quad-Tree]] *
-* [[Oct-Tree]] *
-* [[Bsp-Tree]] *
-* [[KD-Tree]] *
+* [[R-Tree]]
+* [[B-Tree]]
+* [[R*-Tree]]
+* [[Quad-Tree]]
+* [[Oct-Tree]]
+* [[Bsp-Tree]]
+* [[KD-Tree]]
 
-**Installation**
+**Clustering**
+* [[Dbscan]]
+* [[K-Means]]
+
+**Algorithms**
+* [[Douglass Peucker]]
+* [[Shortest Path]]
