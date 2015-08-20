@@ -10,7 +10,7 @@
 * [[Oct-Tree]]
 * [[Bsp-Tree]]
 * [[KD-Tree]]
-
+---
 **Clustering**
 * [[Dbscan]]
 * [[K-Means]]
