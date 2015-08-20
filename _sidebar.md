@@ -18,3 +18,4 @@
 **Algorithms**
 * [[Douglass Peucker]]
 * [[Shortest Path]]
+* [[Nearest Neighbor]]
