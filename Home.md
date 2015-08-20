@@ -1,1 +1,1 @@
-Welcome to the 4553-Spatial-DataStructures- wiki!
+Welcome to the 4553-Spatial-DataStructures wiki!
