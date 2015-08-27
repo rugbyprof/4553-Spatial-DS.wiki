@@ -57,14 +57,14 @@ The most important topological relations between objects that are used in GIS ap
 | Covered by |
 |-------|
 |_Object B is covered by object A_|
-| ![](http://f.cl.ly/items/0O2F0t372L322W193S2T/covered_by.png) | 
+| ![](http://f.cl.ly/items/120U051S0p1v3h3H3r3T/covered_by.png) | 
 | It is the opposite of "covers". If A is covered by B, then B covers A. |
 
 
 | Equal |
 |-------|
 | _Object B and object A match_. |
-|![](http://f.cl.ly/items/3v1W3C2l3m0E1W0k1y2u/equals.png) |
+|![](http://f.cl.ly/items/3l1U1W083W07171y390s/equals.png) |
 | Test for equality of the initial geometry object and a different geometry object. The interior and the boundary of an object are lying on the boundary of the other object and vice versa. This happens when a line falls exactly on the boundary of a polygon. The coordinates of all components have to be equal. The compared geometry objects must be equal.|
 
 The following table shows the most common topological relations:
