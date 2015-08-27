@@ -73,7 +73,7 @@ The most important topological relations between objects that are used in GIS ap
 |![](http://f.cl.ly/items/3l1U1W083W07171y390s/equals.png) |
 | Test for equality of the initial geometry object and a different geometry object. The interior and the boundary of an object are lying on the boundary of the other object and vice versa. This happens when a line falls exactly on the boundary of a polygon. The coordinates of all components have to be equal. The compared geometry objects must be equal.|
 
-The following table shows the most common topological relations:
+Summary of common topological relations:
 
 ![](http://f.cl.ly/items/0g1509133d1c3E063z3Z/topological_relations.png)
 
