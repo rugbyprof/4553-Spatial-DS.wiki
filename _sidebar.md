@@ -5,8 +5,8 @@
 * [[Minimum Bounding Rectangle]]
 
 **Trees**
-* [[R-Tree]]
 * [[B-Tree]]
+* [[R-Tree]]
 * [[R*-Tree]]
 * [[Quad-Tree]]
 * [[Oct-Tree]]
