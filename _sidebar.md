@@ -1,6 +1,7 @@
 **Basic Definitions**
 * [[Points, Lines, Polygons]]
-* [[Trees, Graphs]]
+* [[Binary Trees]]
+* [[Graphs]]
 * [[Raster vs Vector]]
 * [[Topological Relationships]]
 * [[Minimum Bounding Rectangle]]
