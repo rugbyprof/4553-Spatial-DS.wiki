@@ -27,26 +27,31 @@ The most important topological relations between objects that are used in GIS ap
 | Disjoint |
 |-------|
 |_There is no intersection area between object A and object B_| 
+|![](http://f.cl.ly/items/0N0u1T3h0s1u3H1n2l47/disjoint.png) |
 
 | Meet |
 |-------|
 |_Object A and object B meet at the boundary_| 
+| ![](http://f.cl.ly/items/190K1L3U1D033p043c2Z/meets.png) | 
 |The boundaries meet, but not the interior. Two geometry objects meet if the boundaries touch. |
 
 | Overlap |
 |-------|
 | _Object A and object B overlap_ |
+| ![](http://f.cl.ly/items/2d0E0L0v360F330U172b/overlap.png) | 
 |**Overlap with disjoint:** The interior of an object intersects the boundary and the interior of the other object, but the boundaries do not intersect. That is the case if a line starts outside a polygon (area) and ends in the interior of the polygon.|
 |**Overlap with Intersect:** The boundaries and the interior of both objects intersect. If a geometry object has to intersect another geometry object the geometry needs to be part of the dimension of the bigger object. That means: <br>- _Points_<br> &nbsp;&nbsp;&nbsp;&nbsp;- Cannot intersect with points, lines or areas.<br>- _Lines_<br> &nbsp;&nbsp;&nbsp;&nbsp;- Cannot intersect with points.<br> &nbsp;&nbsp;&nbsp;&nbsp;- Can intersect with other lines » intersection = point.<br> &nbsp;&nbsp;&nbsp;&nbsp;- Can intersect with polygons » intersection = lines (or points). |
 
 | Contains |
 |-------|
 | _Object A contains object B_| 
+| ![](http://f.cl.ly/items/1i2X0H1w1a1h0R3E1f2x/contains.png) | 
 |Test whether the initial geometry object encloses a different geometry object. The interior and the boundary of an object are completely inside of the other object. A geometry object cannot contain a geometry object of higher order. E.g.:<br> - Points can not contain lines or polygons.<br> - Lines can not contain polygons. |
 
 | Inside |
 |-------|
 | _Object B lies inside object A_| 
+| ![](http://f.cl.ly/items/0T3g3W3k0b421S0U2Y2B/inside.png) | 
 |It is the opposite of "contain". If A is inside B, then B contains A. |
 
 | Covers |
