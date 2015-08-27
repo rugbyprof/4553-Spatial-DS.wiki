@@ -52,6 +52,7 @@ The most important topological relations between objects that are used in GIS ap
 | Covers |
 |-------|
 |_Object A covers object B_| 
+| ![](http://f.cl.ly/items/3233080J0K3B3c1k0c3G/covers.png) | 
 |The interior of an object is completely inside the other object and the boundaries intersect. A geometry object can’t include a geometry object of higher dimension. <br>That means: <br> - Points can not contain lines or polygons. <br> - Lines can not contain polygons. |
 
 | Covered by |
