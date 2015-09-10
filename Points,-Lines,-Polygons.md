@@ -30,13 +30,11 @@ A polygon is a two-dimensional geometric figure with these characteristics:
 
 The Polygon type that we typically see represents N lines: 
 ```
-[
-[(X<sub>0</sub>,Y<sub>0</sub>),(X<sub>1</sub>,Y<sub>1</sub>)],
-[(X<sub>1</sub>,Y<sub>1</sub>),(X<sub>2</sub>,Y<sub>2</sub>)], 
-[(X<sub>2</sub>,Y<sub>2</sub>),(X<sub>3</sub>,Y<sub>3</sub>)],
+[[(X<sub>0</sub>,Y<sub>0</sub>),(X<sub>1</sub>,Y<sub>1</sub>)],
+ [(X<sub>1</sub>,Y<sub>1</sub>),(X<sub>2</sub>,Y<sub>2</sub>)], 
+ [(X<sub>2</sub>,Y<sub>2</sub>),(X<sub>3</sub>,Y<sub>3</sub>)],
  ... ,  
-[(X<sub>n</sub>,Y<sub>n</sub>),(X<sub>0</sub>,Y<sub>0</sub>)] 
-]
+ [(X<sub>n</sub>,Y<sub>n</sub>),(X<sub>0</sub>,Y<sub>0</sub>)]]
 ```
 where the ending point (X<sub>n</sub>,Y<sub>n</sub>) closes the shape by connecting with the point (X<sub>0</sub>,Y<sub>0</sub>) .
 In the example below we see a polygon consisting of the following points: <br>
