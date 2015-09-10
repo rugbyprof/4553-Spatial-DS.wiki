@@ -29,15 +29,15 @@ A polygon is a two-dimensional geometric figure with these characteristics:
 - It is closed -- it divides the plane into two distinct regions, one inside and the other outside the polygon.
 
 The Polygon type that we typically see represents N lines: 
-```
-[[(X<sub>0</sub>,Y<sub>0</sub>),(X<sub>1</sub>,Y<sub>1</sub>)],
- [(X<sub>1</sub>,Y<sub>1</sub>),(X<sub>2</sub>,Y<sub>2</sub>)], 
- [(X<sub>2</sub>,Y<sub>2</sub>),(X<sub>3</sub>,Y<sub>3</sub>)],
- ... ,  
- [(X<sub>n</sub>,Y<sub>n</sub>),(X<sub>0</sub>,Y<sub>0</sub>)]]
-```
+>
+[ [(X<sub>0</sub>,Y<sub>0</sub>),(X<sub>1</sub>,Y<sub>1</sub>)],<br>
+  [(X<sub>1</sub>,Y<sub>1</sub>),(X<sub>2</sub>,Y<sub>2</sub>)],<br>
+  [(X<sub>2</sub>,Y<sub>2</sub>),(X<sub>3</sub>,Y<sub>3</sub>)],<br>
+  ... ,<br>  
+  [(X<sub>n</sub>,Y<sub>n</sub>),(X<sub>0</sub>,Y<sub>0</sub>)] ]<br>
+
 where the ending point (X<sub>n</sub>,Y<sub>n</sub>) closes the shape by connecting with the point (X<sub>0</sub>,Y<sub>0</sub>) .
 In the example below we see a polygon consisting of the following points: <br>
-[(-2,4),(2,3),(3,1),(1,-1),(-2,1)]
+> [(-2,4),(2,3),(3,1),(1,-1),(-2,1)]
 
 ![](http://f.cl.ly/items/2Q2q1m3M1V1w0M2N203F/polygon_example_400.png)
