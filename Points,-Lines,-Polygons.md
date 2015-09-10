@@ -1,4 +1,4 @@
-Point
+## Point
 
 **Definition**:
 A point specifies only location; it has no length, width, or depth. We usually represent a point with a dot on paper, but the dot we make has some dimension, while a true point has dimension 0.
@@ -9,7 +9,7 @@ The Point type typically represents a single location in 2D space specified by a
 
 ---
 
-Line
+## Line
 
 **Definition**:
 A line has only one dimension: length. It continues forever in two directions (so it has infinite length), but it has no width at all. A line connects two points via the shortest path, and then continues on in both directions.
@@ -20,7 +20,7 @@ The Line type that we typically use represents 2 point locations specified by a 
 
 ----
 
-Polygon
+## Polygon
 
 A polygon is a two-dimensional geometric figure with these characteristics:
 
