@@ -39,6 +39,7 @@ The Polygon type that we typically see represents N lines:
 ]
 ```
 where the ending point (X<sub>n</sub>,Y<sub>n</sub>) closes the shape by connecting with the point (X<sub>0</sub>,Y<sub>0</sub>) .
-In the example below we see a polygon consisting of the following points: [(-2,4),(2,3),(3,1),(1,-1),(-2,1)]
+In the example below we see a polygon consisting of the following points: <br>
+[(-2,4),(2,3),(3,1),(1,-1),(-2,1)]
 
 ![](http://f.cl.ly/items/2Q2q1m3M1V1w0M2N203F/polygon_example_400.png)
