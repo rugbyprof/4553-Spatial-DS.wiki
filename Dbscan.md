@@ -40,6 +40,9 @@ We define 3 terms, required for understanding the DBSCAN algorithm:
 - **Density reachable**: A point “A” is density reachable from “B” if there are a set of core points leading from “B” to “A.
 - **Density connected**: Two points “A” and “B” are density connected if there are a core point “C”, such that both “A” and “B” are density reachable from “C”.
 
+
+![](https://d3vv6lp55qjaqc.cloudfront.net/items/1Q1R2s2e0i0927170H3e/dbscandefinitions.jpg?X-CloudApp-Visitor-Id=1094421)
+
 A **density-based cluster** is defined as a group of density connected points. The algorithm of density-based clustering (DBSCAN) works as follows:
 >
 >1. For each point ___x___<sub>___i___</sub>, compute the distance between ___x___<sub>___i___</sub> and the other points. Finds all neighbor points within distance **eps** of the starting point (___x___<sub>___i___</sub>). Each point, with a neighbor count greater than or equal to **MinPts**, is marked as core point or visited.
@@ -47,7 +50,6 @@ A **density-based cluster** is defined as a group of density connected points. T
 >3. Iterate through the remaining unvisited points in the dataset.
 >Those points that do not belong to any cluster are treated as outliers or noise.
 
-![](https://d3vv6lp55qjaqc.cloudfront.net/items/1Q1R2s2e0i0927170H3e/dbscandefinitions.jpg?X-CloudApp-Visitor-Id=1094421)
 
 
 ```python
