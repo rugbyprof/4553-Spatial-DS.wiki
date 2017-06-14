@@ -136,3 +136,5 @@ def test_dbscan():
     min_points = 2
     assert dbscan(m, eps, min_points) == [1, 1, 1, 2, 2, 2, None]
 ```
+
+<sub>source: http://www.sthda.com/english/wiki/dbscan-density-based-clustering-for-discovering-clusters-in-large-datasets-with-noise-unsupervised-machine-learning </sub>
