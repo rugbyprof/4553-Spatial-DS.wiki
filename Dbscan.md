@@ -138,5 +138,5 @@ def test_dbscan():
 ```
 
 - <sub>sources:</sub> 
-    - <sub>http://www.sthda.com/english/wiki/dbscan-density-based-clustering-for-discovering-clusters-in-large-datasets-with-noise-unsupervised-machine-learning<sub> 
-    - <sub>Source: https://github.com/choffstein/dbscan</sub>
+    - <sub>[sthda.com - dbscan](http://www.sthda.com/english/wiki/dbscan-density-based-clustering-for-discovering-clusters-in-large-datasets-with-noise-unsupervised-machine-learning)<sub> 
+    - <sub>[Choffstein-dbscan](https://github.com/choffstein/dbscan)</sub>
