@@ -50,8 +50,7 @@ A **density-based cluster** is defined as a group of density connected points. T
 >3. Iterate through the remaining unvisited points in the dataset.
 >Those points that do not belong to any cluster are treated as outliers or noise.
 
-
-
+Source: https://github.com/choffstein/dbscan
 ```python
 # -*- coding: utf-8 -*-
 
