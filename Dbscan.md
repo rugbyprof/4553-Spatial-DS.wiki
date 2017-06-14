@@ -50,13 +50,14 @@ A **density-based cluster** is defined as a group of density connected points. T
 >3. Iterate through the remaining unvisited points in the dataset.
 >Those points that do not belong to any cluster are treated as outliers or noise.
 
-Source: https://github.com/choffstein/dbscan
 ```python
 # -*- coding: utf-8 -*-
 
 # A Density-Based Algorithm for Discovering Clusters in Large Spatial Databases with Noise
 # Martin Ester, Hans-Peter Kriegel, Jörg Sander, Xiaowei Xu
 # dbscan: density based spatial clustering of applications with noise
+
+# Source: https://github.com/choffstein/dbscan
 
 import numpy as np
 import math
@@ -136,4 +137,6 @@ def test_dbscan():
     assert dbscan(m, eps, min_points) == [1, 1, 1, 2, 2, 2, None]
 ```
 
-<sub>source: http://www.sthda.com/english/wiki/dbscan-density-based-clustering-for-discovering-clusters-in-large-datasets-with-noise-unsupervised-machine-learning </sub>
+- <sub>sources:</sub> 
+    - <sub>http://www.sthda.com/english/wiki/dbscan-density-based-clustering-for-discovering-clusters-in-large-datasets-with-noise-unsupervised-machine-learning<sub> 
+    - <sub>Source: https://github.com/choffstein/dbscan</sub>
